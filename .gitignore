@@ -1,0 +1,8 @@
+# Only the README, the demo video and the app go to GitHub.
+# Everything else stays on the laptop.
+/*
+!/.gitignore
+!/README.md
+!/StudyBuddy-0.2.0.apk
+!/demo-video/
+/demo-video/source/
